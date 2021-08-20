@@ -7,6 +7,7 @@
 | finite verb | person, number, tense, mood, voice |  |   | | | 
 | infinitive | tense, voice |  |  | | | 
 | participle | tense, voice, gender, case, number | |  | | | 
-| verbal adjective |  gender, case, number |  |  **N/A** |  | |
+| gerund |  case |  |  **N/A** |  | |
+| gerundive |  gender, case, number |  |  **N/A** |  | |
 | adjective | gender, case, number, degree | | | | |
 | adverb | degree |  |  **N/A** | | | | 
